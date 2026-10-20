@@ -1,5 +1,13 @@
 # Axiomatic
 
+> **Superseded by [Drift](https://github.com/atyronesmith/drift).** Axiomatic is no longer maintained. Its core goals of rule compilation, classifier distillation, and standalone Python artifact generation have been incorporated into Drift.
+
+Drift provides rule synthesis, classifier training, standalone Python export, validation, and iterative refinement through `drift synthesize`, `drift distill`, `drift compile`, `drift build`, `drift validate`, and `drift refine`. See [Drift's hybrid framework documentation](https://github.com/atyronesmith/drift/blob/main/docs/HYBRID.md) for the current workflow.
+
+This repository preserves the original proposal and implementation scaffold. The sections below describe the proposed architecture and usage, not working features. The proposed neural LoRA backend, Go output, and arbitrary function generation were not implemented here and are not implied to be available in Drift.
+
+---
+
 Compile LLM capabilities into deterministic code, decision trees, or small models that run without API keys.
 
 ## The Problem

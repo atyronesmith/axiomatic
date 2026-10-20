@@ -1,5 +1,7 @@
 # Axiomatic Design Document
 
+> **Historical proposal — superseded by [Drift](https://github.com/atyronesmith/drift).** Axiomatic is no longer maintained. Drift implements the core rule compilation, classifier distillation, and standalone Python export capabilities. This document preserves the original design, including proposals that were not implemented. See the [repository status notice](../README.md) and [Drift's hybrid framework documentation](https://github.com/atyronesmith/drift/blob/main/docs/HYBRID.md) for current context.
+
 ## Problem Statement
 
 Modern CI/CD pipelines increasingly need natural language capabilities — summarizing READMEs, classifying issues, generating descriptions, extracting structured data from unstructured text. Today these tasks require cloud LLM API calls, which introduce three hard constraints:
